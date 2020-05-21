@@ -16,7 +16,7 @@ The basic app architecture in Ignitor is similar to Flux, in that Components fir
 
 When the State is updated, Components are notified and reload the changed State (possibly causing a re-render).
 
-![Basic Architecture](https://github.com/tickbag/ignitor.wiki/images/basic-architecture.png)
+![Basic Architecture](https://github.com/tickbag/ignitor/wiki/images/basic-architecture.png)
 
 In order to maintain this one-way circular flow through the app several requirements are enforced:
 - Access to the State is split into Read and Update. Typically a Component will get a State reader via the `.GetState()` method, whereas an Action handler may want a State updater (via `.GetUpdater()`).
