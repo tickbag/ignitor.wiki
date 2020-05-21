@@ -1,6 +1,6 @@
 Ignitor is a project to establish an opinionated framework for developing a Blazor WebAssembly project.
 
-Blazor sets out a number of concepts and ways of dealing with UI Components, one and two way binding and even hints at State Notification but is reasonable quite on how the application should hang together as a whole.
+Blazor sets out a number of concepts and ways of dealing with UI Components, one and two way binding and even hints at State Notification but is reasonable quiet on how the application should hang together as a whole.
 
 This is where Ignitor comes in.
 It's an architectural approach and a library of interrelated tools to achieve that architecture.
@@ -13,6 +13,7 @@ It's an architectural approach and a library of interrelated tools to achieve th
 
 # Architecture
 The basic app architecture in Ignitor is similar to Flux, in that Components fire off Actions that are Handled by code (business logic) which then updates State.
+
 When the State is updated, Components are notified and reload the changed State (possibly causing a re-render).
 
 [Basic Architectre Image here]
@@ -34,6 +35,8 @@ In order to maintain this one-way circular flow through the app several requirem
 
 ## Hey, I like using Hooks on React
 No problem.
+
 Hooks provide you with a simple mechanism for accessing state for a component. Ignitor can be used in a similar way.
 Just inject the State you want and you have access to the `GetState()` and `GetUpdater()` methods to do any State manipulation you like.
+
 Just ensure that you only update State when an Action happens (like clicking a button or tabbing off), and you can shortcut the entire flow mentioned above while still actually adhering to it!
