@@ -26,12 +26,19 @@ In order to maintain this one-way circular flow through the app several requirem
 - You can mutate (change) data as much as you like in the Component or the Action handler. Don't worry about your changes, the data is isolated and won't affect anything else until you want it to.
 - The State (and View) models are created using simple object constructs and kept as flattened as possible. No deep object graphs please.
   - This means:
-     - Arrays rather than Lists
+     - One-dimensional Arrays rather than Lists
      - Dictionary's should become their own state where possible
      - All models are concrete - no interfaces please
      - All models are read/write - might seem counter intuitive, but Immutability is handled outside of the model.
      - All models have parameterless constructors
-     - Self-referenced objects and recursive object graphs are *prohibited*. Turn the links into Id's and give them their own state
+     - Self-referenced objects and recursive object graphs are ***prohibited***. Turn the links into Id's and give them their own state
+
+The architecture of Ignitor allows for contextual state to be maintained at a component level. This means one or more components can define a shared state that is isolated from the Global Application State.
+
+In fact the whole circular flow operates conceptually at both the Component context level as well as the whole application level.
+
+![Advanced Architecture](https://github.com/tickbag/ignitor/wiki/images/advanced-architecture.png)
+
 
 ## Hey, I like using Hooks on React
 No problem.
