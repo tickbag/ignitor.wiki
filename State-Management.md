@@ -1,4 +1,3 @@
-# State Management
 ## What is State
 State is a term that often comes up in front-end development. In essense, state is just how something is at any point in time.
 

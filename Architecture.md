@@ -1,5 +1,3 @@
-# Architecture
-
 ## The basics
 The basic app architecture in Ignitor is similar to Flux, in that Components fire off Actions that are Handled by code (business logic) which then updates State.
 
